@@ -1,0 +1,18 @@
+{
+  "name": "fraudshield-sdk",
+  "version": "1.0.0",
+  "description": "Real-time UPI fraud detection SDK with XGBoost, LightGBM for Indian payments, RBI compliant explainability",
+  "keywords": ["fraud", "detection", "upi", "xgboost", "lightgbm", "ml", "rbi", "india", "nbfc", "payments", "codexxa"],
+  "homepage": "https://codexxa.in/project-name-come-here",
+  "bugs": {"url": "https://github.com/Codexxa-Business-Solution/fraudshield-sdk/issues", "email": "contact@codexxa.in"},
+  "license": "MIT",
+  "author": {"name": "Codexxa Business Solutions Pvt Ltd", "email": "contact@codexxa.in", "url": "https://codexxa.in"},
+  "main": "src/fraudshield/__init__.py",
+  "python_requires": ">=3.10",
+  "install_requires": ["numpy>=1.26.0", "pandas>=2.1.0", "pydantic>=2.5.0", "fastapi>=0.109.0"],
+  "extras_require": {
+    "gpu": ["xgboost-gpu", "cupy-cuda12x"],
+    "all": ["xgboost", "lightgbm", "shap", "fastapi", "uvicorn"]
+  },
+  "repository": {"type": "git", "url": "https://github.com/Codexxa-Business-Solution/fraudshield-sdk"}
+}
